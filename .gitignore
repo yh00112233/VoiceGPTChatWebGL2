@@ -1,0 +1,95 @@
+# Unity项目的.gitignore文件
+
+# Unity生成的文件夹
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Unity3D生成的元数据
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D生成的崩溃报告
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# 可能包含敏感信息的Crashlytics生成的文件
+crashlytics-build.properties
+
+# Visual Studio / Rider / VS Code等IDE生成的文件
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 操作系统生成的文件
+.DS_Store*
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+[Tt]humbs.db
+[Dd]esktop.ini
+
+# 排除所有大型资源文件
+/Assets/新模型/
+/Assets/数字人模型/
+/Assets/fbx+tex+bahou/
+/Assets/sourceimages/
+/Assets/舞蹈/
+/Assets/科目三_/
+/Assets/KPOP_Mina/
+/舞蹈MP3/
+/CapturedImages/
+
+# 排除所有大型二进制文件
+*.fbx
+*.FBX
+*.asset
+*.psd
+*.png
+*.jpg
+*.jpeg
+*.tga
+*.mp3
+*.wav
+*.dll
+*.so
+*.a
+*.dylib
+
+# 保留特定的脚本和配置文件
+!Assets/Scripts/**/*.cs
+!Assets/Plugins/WebGL/**/*.jslib
+!Assets/Resources/**/*.json
+!Assets/Resources/**/*.txt
+!Assets/Resources/**/*.xml
+!ProjectSettings/*.asset
+!ProjectSettings/*.json
+!ProjectSettings/*.txt
+
+# 排除临时捕获的图像
+/CapturedImages/ 
