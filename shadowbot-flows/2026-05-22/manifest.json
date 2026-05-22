@@ -1,0 +1,30 @@
+﻿[
+    {
+        "name":  "抖店商品上架流程",
+        "app_uuid":  "cd48d74b-1516-42d8-83b7-ea2c843e7696",
+        "source_user":  "939792394623070208",
+        "source_root":  "C:\\Users\\a\\AppData\\Local\\ShadowBot\\users\\939792394623070208\\apps\\cd48d74b-1516-42d8-83b7-ea2c843e7696",
+        "package_uuid":  "cd48d74b-1516-42d8-83b7-ea2c843e7696",
+        "package_name":  "抖店商品上架流程",
+        "robot_modify":  "2026-05-22 11:29:02",
+        "package_modify":  "2026-05-22 11:29:02",
+        "archive":  "douyin-shop-upload.zip",
+        "archive_mb":  19.35,
+        "exported_at":  "2026-05-22 16:34:55",
+        "note":  "Archive includes xbot_robot, xbot_extensions, xbot_selectors; excludes venv310."
+    },
+    {
+        "name":  "抖店商品上架流程-挖象",
+        "app_uuid":  "93109508-b8c4-4fb8-b9f9-49f90cbe442a",
+        "source_user":  "939792394623070208",
+        "source_root":  "C:\\Users\\a\\AppData\\Local\\ShadowBot\\users\\939792394623070208\\apps\\93109508-b8c4-4fb8-b9f9-49f90cbe442a",
+        "package_uuid":  "93109508-b8c4-4fb8-b9f9-49f90cbe442a",
+        "package_name":  "抖店商品上架流程-挖象",
+        "robot_modify":  "2026-05-22 16:23:50",
+        "package_modify":  "2026-05-22 16:23:50",
+        "archive":  "douyin-shop-upload-waxiang.zip",
+        "archive_mb":  17.98,
+        "exported_at":  "2026-05-22 16:37:05",
+        "note":  "Archive includes xbot_robot, xbot_extensions, xbot_selectors; excludes venv310."
+    }
+]
